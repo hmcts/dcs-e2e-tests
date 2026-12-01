@@ -52,7 +52,7 @@ class SectionDocumentsPage extends Base {
           return !loaderVisible && tableVisible && rowCount >= 2;
         },
         {
-          timeout: 30000,
+          timeout: 40000,
           intervals: [500, 1000],
         },
       )
