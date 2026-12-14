@@ -92,7 +92,7 @@ test.describe("@nightly @regression Register New user in CCDCS", () => {
     //New user logs in post-email verification
 
     await homePage.navigation.navigateTo("LogOn");
-    await loginPage.loginAsNewUserRegistered(userName);
+    await loginPage.loginAsNewUserRegistered(userEmail);
     await homePage.navigation.navigateTo("ViewCaseListLink");
 
     // Flow handlers - Self Inviting or Invitation Only user role actions
@@ -127,7 +127,7 @@ test.describe("@nightly @regression Register New user in CCDCS", () => {
 
           await homePage.navigation.logOff();
           await homePage.navigation.navigateTo("LogOn");
-          await loginPage.loginAsNewUserRegistered(userName);
+          await loginPage.loginAsNewUserRegistered(userEmail);
 
           // Confirm user can access Case Search
           await homePage.navigation.navigateTo("ViewCaseListLink");
@@ -155,7 +155,7 @@ test.describe("@nightly @regression Register New user in CCDCS", () => {
 
           await homePage.navigation.logOff();
           await homePage.navigation.navigateTo("LogOn");
-          await loginPage.loginAsNewUserRegistered(userName);
+          await loginPage.loginAsNewUserRegistered(userEmail);
 
           // Expect rejection message preventing access
           await homePage.navigation.navigateTo("ViewCaseListLink");

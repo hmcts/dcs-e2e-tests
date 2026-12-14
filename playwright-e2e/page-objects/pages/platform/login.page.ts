@@ -19,12 +19,13 @@ class LoginPage extends Base {
 
   constructor(page) {
     super(page);
-    this.username = page.locator("#UserName");
+    this.username = page.locator("#Email").or(page.locator("#UserName"));
     this.password = page.locator("#Password");
     this.loginButton = page.locator(".button-level-two");
     this.cookieConsent = page.locator(".cb-enable");
     this.loginErrorMessage = page.locator("#validationSummary");
-    this.usernameErrorMessage = page.locator("#UserName_validationMessage");
+    this.usernameErrorMessage = page
+      .locator("#Email_validationMessage") .or(page.locator("#UserName_validationMessage"));
     this.passwordErrorMessage = page.locator("#Password_validationMessage");
   }
 
