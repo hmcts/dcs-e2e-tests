@@ -72,7 +72,7 @@ class CreateCasePage extends Base {
   }
 
   async handleUrnField(prosecutedBy: string, newCaseUrn: string) {
-    if (prosecutedBy === "CPS" || prosecutedBy === "NSL Test") {
+    if (prosecutedBy === "CPS" || prosecutedBy === "NSL Test" || prosecutedBy === "CPS 2" || prosecutedBy === "FOOBAR") {
       await expect(this.caseUrn).toBeEnabled({ timeout: 10_000 });
       await this.caseUrn.fill(newCaseUrn);
     } else {
