@@ -19,6 +19,7 @@ const urls = {
 export interface UserCredentials {
   group: string;
   username: string;
+  email: string;
   password: string;
   sessionFile?: string;
   cookieName?: string;
@@ -76,64 +77,74 @@ export const config: Config = {
   users: {
     hmctsAdmin: {
       group: "HMCTSAdmin",
-      username: "andrew.trainer01@hmcts.gsi.gov.uk",
+      username: "Trainer01",
+      email: "andrew.trainer01@hmcts.gsi.gov.uk",
       password: process.env.HMCTS_ADMIN_PASSWORD as string,
       sessionFile: sessionPath("trainer01"),
       cookieName: ".ASPXAUTH",
     },
     accessCoordinator: {
       group: "AccessCoordinator",
-      username: "testachmcts@justice.gov.uk",
+      username: "TestACHMCTS",
+      email: "testachmcts@justice.gov.uk",
       password: process.env.TESTAC_PASSWORD as string,
       sessionFile: sessionPath("TestACHMCTS"),
       cookieName: ".ASPXAUTH",
     },
     admin: {
       group: "Admin",
-      username: "testadmin@justice.gov.uk",
+      username: "TestAdmin",
+      email: "testadmin@justice.gov.uk",
       password: process.env.ADMIN_PASSWORD as string,
       sessionFile: sessionPath("Admin"),
       cookieName: ".ASPXAUTH",
     },
     cpsAdmin: {
       group: "CPSAdmin",
-      username: "kim.trainer11@cps.gsi.gov.uk",
+      username: "Trainer11",
+      email: "kim.trainer11@cps.gsi.gov.uk",
       password: process.env.CPS_ADMIN_PASSWORD as string,
       sessionFile: sessionPath("trainer11"),
     },
     cpsProsecutor: {
       group: "CPSProsecutor",
-      username: "peter.trainer16@cps.gsi.gov.uk",
+      username: "Trainer16",
+      email: "peter.trainer16@cps.gsi.gov.uk",
       password: process.env.CPS_PROSECUTOR_PASSWORD as string,
       sessionFile: sessionPath("trainer16"),
     },
     defenceAdvocateA: {
       group: "DefenceAdvocateA",
-      username: "una.trainer21@pspb.cjsm.co.uk",
+      username: "Trainer21",
+      email: "una.trainer21@pspb.cjsm.co.uk",
       password: process.env.DEFENCE_ADVOCATE_A_PASSWORD as string,
       sessionFile: sessionPath("trainer21"),
     },
     defenceAdvocateB: {
       group: "DefenceAdvocateB",
-      username: "vincent.trainer22@pspb.cjsm.co.uk",
+      username: "Trainer22",
+      email: "vincent.trainer22@pspb.cjsm.co.uk",
       password: process.env.DEFENCE_ADVOCATE_B_PASSWORD as string,
       sessionFile: sessionPath("trainer22"),
     },
     defenceAdvocateC: {
       group: "DefenceAdvocateC",
-      username: "winifred.trainer23@pspb.cjsm.co.uk",
+      username: "Trainer23",
+      email: "winifred.trainer23@pspb.cjsm.co.uk",
       password: process.env.DEFENCE_ADVOCATE_C_PASSWORD as string,
       sessionFile: sessionPath("trainer23"),
     },
     fullTimeJudge: {
       group: "FullTimeJudge",
-      username: "alma.trainer27@judiciary.gsi.gov.uk",
+      username: "Trainer27",
+      email: "alma.trainer27@judiciary.gsi.gov.uk",
       password: process.env.FT_JUDGE_PASSWORD as string,
       sessionFile: sessionPath("trainer27"),
     },
     probationStaff: {
       group: "ProbationStaff",
-      username: "adam.trainer38@probation.gsi.gov.uk",
+      username: "Trainer38",
+      email: "adam.trainer38@probation.gsi.gov.uk",
       password: process.env.PROBATION_STAFF_PASSWORD as string,
       sessionFile: sessionPath("trainer38"),
     },

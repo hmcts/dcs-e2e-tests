@@ -43,7 +43,7 @@ class LoginPage extends Base {
    * Includes a validation step to handle potential UI flakiness.
    */
   async login(user: UserCredentials) {
-    await this.username.fill(user.username);
+    await this.username.fill(user.email);
     await this.password.fill(user.password);
     await this.loginButton.click();
     await this.loginValidation(user);
